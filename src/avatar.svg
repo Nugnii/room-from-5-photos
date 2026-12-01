@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">B2B4U</title>
+  <rect width="1024" height="1024" fill="white"/>
+  <g transform="translate(512 512) scale(1.84) translate(-242.5 -248)">
+  <g id="symbol">
+    <g fill="#209dea">
+      <path d="M178 80 L272 125 V186 L178 225 Z"/>
+      <path d="M288 68 L383 113 V143 L288 178 Z"/>
+      <path d="M68 365 L162 306.511111 V355 H178 V296.555556 L272 238.066667 V355 H288 V228.111111 L383 169 V428 H68 Z"/>
+    </g>
+    <path fill="#60c819" d="M68 97 L162 142 V219 L417 126 L68 346 Z"/>
+  </g>
+  </g>
+</svg>
